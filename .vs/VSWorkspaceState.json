@@ -8,8 +8,8 @@
     "\\app_server\\views",
     "\\app_server\\views\\layouts",
     "\\app_server\\views\\partials",
-    "\\public"
+    "\\data"
   ],
-  "SelectedNode": "\\app.js",
+  "SelectedNode": "\\app_server\\views\\travel.hbs",
   "PreviewInSolutionExplorer": false
 }
