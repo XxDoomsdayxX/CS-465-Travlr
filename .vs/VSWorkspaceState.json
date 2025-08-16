@@ -4,13 +4,13 @@
     "\\app_admin",
     "\\app_admin\\src",
     "\\app_admin\\src\\app",
-    "\\app_admin\\src\\app\\add-trip",
+    "\\app_admin\\src\\app\\data",
     "\\app_admin\\src\\app\\edit-trip",
-    "\\app_admin\\src\\app\\services",
+    "\\app_admin\\src\\app\\trip-card",
+    "\\app_admin\\src\\assets",
     "\\app_api",
-    "\\app_api\\controllers",
     "\\app_api\\routes"
   ],
-  "SelectedNode": "\\app_admin\\src\\app\\services\\trip-data.ts",
+  "SelectedNode": "\\app_admin\\src\\app\\edit-trip\\edit-trip.ts",
   "PreviewInSolutionExplorer": false
 }

@@ -27,15 +27,16 @@ export class EditTrip implements OnInit {
   ngOnInit(): void {
 
     // Retrieve stashed trip ID 
-    const tripCode = localStorage.getItem("tripCode");
+    let tripCode = localStorage.getItem("tripCode");
     if (!tripCode) {
       alert("Something wrong, couldn't find where I stashed tripCode!"); 
       this.router.navigate(['']);
       return;
     }
 
-    console.log('EditTrip::ngOnInit');
+    console.log('EditTripComponent::ngOnInit');
     console.log('tripcode:' + tripCode);
+
     this.editForm = this.formBuilder.group({
       _id: [],
       code: [tripCode, Validators.required],
@@ -48,39 +49,25 @@ export class EditTrip implements OnInit {
       description: ['', Validators.required]
     })
 
-    this.tripData.getTrip(tripCode!).subscribe({
-      next: (value: any) => {
-        // normalize to the actual trip object
-        const trip =
-          Array.isArray(value) ? value[0] :
-            (value?.data && Array.isArray(value.data) ? value.data[0] :
-              (value?.trip ?? value));
-
-        if (!trip) {
-          this.message = 'No Trip Retrieved!';
-          return;
+    this.tripData.getTrip(tripCode)
+      .subscribe({
+        next: (value: any) => {
+          this.trip = value;
+          // Populate our record into the form 
+          this.editForm.patchValue(value[0]);
+          if (!value) {
+            this.message = 'No Trip Retrieved!';
+          }
+          else {
+            this.message = 'Trip: ' + tripCode + ' retrieved';
+          }
+          console.log(this.message);
+        },
+        error: (error: any) => {
+          console.log('Error: ' + error);
         }
-
-        // format date for <input type="date">
-        const start = trip.start ? new Date(trip.start) : null;
-
-        this.editForm.patchValue({
-          code: trip.code,
-          name: trip.name,
-          length: trip.length,
-          start: start && !isNaN(+start) ? start.toISOString().slice(0, 10) : '',
-          resort: trip.resort,
-          perPerson: trip.perPerson,
-          image: trip.image,
-          description: trip.description
-        });
-
-        this.trip = trip;
-        this.message = 'Trip: ' + tripCode + ' retrieved';
-      },
-      error: (err: any) => console.log('Error:', err)
-    });
-  }
+      })
+  } 
 
   public onSubmit() {
     this.submitted = true;
