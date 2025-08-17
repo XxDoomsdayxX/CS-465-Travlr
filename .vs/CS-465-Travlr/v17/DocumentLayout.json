@@ -3,56 +3,100 @@
   "WorkspaceRootPath": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\edit-trip\\edit-trip.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\edit-trip\\edit-trip.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-listing\\app.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\utils\\jwt.interceptor.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\utils\\jwt.interceptor.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-listing\\trip-listing.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\data\\trips.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\data\\trips.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-listing\\trip-listing.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\navbar\\navbar.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\login\\login.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\login\\login.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\login\\login.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\login\\login.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\services\\authentication.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\services\\authentication.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\navbar\\navbar.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\navbar\\navbar.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\services\\trip-data.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\services\\trip-data.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\storage.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\storage.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\auth-response.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\models\\auth-response.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\models\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\user.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\models\\user.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\routes\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\routes\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\config\\passport.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\config\\passport.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\authentication.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\controllers\\authentication.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,175 +106,318 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "trip-card.ts",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-08-16T23:29:03.562Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "trips.js",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\trips.js",
-              "RelativeDocumentMoniker": "app_api\\controllers\\trips.js",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\trips.js",
-              "RelativeToolTip": "app_api\\controllers\\trips.js",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-08-16T23:28:06.863Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "edit-trip.html",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "RelativeToolTip": "app_admin\\src\\app\\edit-trip\\edit-trip.html",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-08-16T23:26:18.78Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "edit-trip.ts",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\edit-trip\\edit-trip.ts",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCgAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-08-16T23:26:17.809Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "app.config.ts",
               "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.config.ts",
               "RelativeDocumentMoniker": "app_admin\\src\\app\\app.config.ts",
               "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.config.ts",
               "RelativeToolTip": "app_admin\\src\\app\\app.config.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-08-16T23:22:52.652Z",
+              "WhenOpened": "2025-08-17T08:47:22.174Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "app.config.ts",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\app.config.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-listing\\app.config.ts",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\app.config.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\trip-listing\\app.config.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "jwt.interceptor.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\utils\\jwt.interceptor.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\utils\\jwt.interceptor.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\utils\\jwt.interceptor.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\utils\\jwt.interceptor.ts",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwCsAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-08-16T23:14:47.69Z",
+              "WhenOpened": "2025-08-17T07:22:49.581Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "trips.ts",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\data\\trips.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\data\\trips.ts",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\data\\trips.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\data\\trips.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-08-16T23:08:09.871Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "trip-listing.html",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "RelativeToolTip": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-08-16T23:03:36.795Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "index.html",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\index.html",
-              "RelativeDocumentMoniker": "app_admin\\src\\index.html",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\index.html",
-              "RelativeToolTip": "app_admin\\src\\index.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-08-16T23:01:45.85Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "app.ts",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.ts",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.ts",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.ts",
-              "RelativeToolTip": "app_admin\\src\\app\\app.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-08-16T22:57:50.373Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "trip-listing.ts",
               "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.ts",
               "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-listing\\trip-listing.ts",
               "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.ts",
               "RelativeToolTip": "app_admin\\src\\app\\trip-listing\\trip-listing.ts",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
-              "WhenOpened": "2025-08-16T22:57:27.956Z",
+              "WhenOpened": "2025-08-17T07:16:53.254Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
+              "Title": "trip-listing.html",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-listing\\trip-listing.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-17T07:16:30.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "trip-card.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T06:58:15.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "trip-card.html",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.html",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\trip-card\\trip-card.html",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-17T06:57:14.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "app.routes.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.routes.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.routes.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.routes.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\app.routes.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T06:52:52.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "login.component.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\login\\login.component.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\login\\login.component.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\login\\login.component.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\login\\login.component.ts",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T06:47:47.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "login.component.html",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\login\\login.component.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\login\\login.component.html",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\login\\login.component.html",
+              "RelativeToolTip": "app_admin\\src\\app\\login\\login.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-17T06:46:44.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "app.html",
               "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.html",
               "RelativeDocumentMoniker": "app_admin\\src\\app\\app.html",
               "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.html",
               "RelativeToolTip": "app_admin\\src\\app\\app.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-08-16T22:53:04.237Z",
+              "WhenOpened": "2025-08-17T06:39:18.746Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "app.css",
-              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.css",
-              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.css",
-              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.css",
-              "RelativeToolTip": "app_admin\\src\\app\\app.css",
+              "Title": "app.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\app.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\app.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T06:35:35.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "navbar.html",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\navbar\\navbar.html",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.html",
+              "RelativeToolTip": "app_admin\\src\\app\\navbar\\navbar.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-17T06:31:04.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "navbar.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\navbar\\navbar.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\navbar\\navbar.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T06:30:22.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "navbar.spec.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.spec.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\navbar\\navbar.spec.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\navbar\\navbar.spec.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\navbar\\navbar.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T06:29:41.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "authentication.service.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\services\\authentication.service.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\services\\authentication.service.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\services\\authentication.service.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\services\\authentication.service.ts",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwG8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T05:49:41.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "trip-data.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\services\\trip-data.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\services\\trip-data.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\services\\trip-data.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\services\\trip-data.ts",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T05:54:13.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "auth-response.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\auth-response.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\models\\auth-response.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\auth-response.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\models\\auth-response.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T05:46:44.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "user.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\user.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\models\\user.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\user.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\models\\user.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T05:24:07.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "user.spec.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\user.spec.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\models\\user.spec.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\models\\user.spec.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\models\\user.spec.ts",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-08-16T22:53:01.981Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T05:24:04.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "storage.ts",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\storage.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\storage.ts",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_admin\\src\\app\\storage.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\storage.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-17T04:46:10.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "trips.js",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\trips.js",
+              "RelativeDocumentMoniker": "app_api\\controllers\\trips.js",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\trips.js",
+              "RelativeToolTip": "app_api\\controllers\\trips.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-17T03:28:56.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "passport.js",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\config\\passport.js",
+              "RelativeDocumentMoniker": "app_api\\config\\passport.js",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\config\\passport.js",
+              "RelativeToolTip": "app_api\\config\\passport.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-17T02:29:28.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\routes\\index.js",
+              "RelativeDocumentMoniker": "app_api\\routes\\index.js",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\routes\\index.js",
+              "RelativeToolTip": "app_api\\routes\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-17T00:59:45.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "authentication.js",
+              "DocumentMoniker": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\authentication.js",
+              "RelativeDocumentMoniker": "app_api\\controllers\\authentication.js",
+              "ToolTip": "C:\\Users\\walke\\Workspace\\CS-465-Travlr\\app_api\\controllers\\authentication.js",
+              "RelativeToolTip": "app_api\\controllers\\authentication.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-17T00:47:49.197Z",
               "EditorCaption": ""
             }
           ]

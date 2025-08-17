@@ -1,11 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { TripListing } from './trip-listing/trip-listing';
+import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
+import { Navbar } from './navbar/navbar';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterModule],
+  imports: [CommonModule, RouterModule, Navbar],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
