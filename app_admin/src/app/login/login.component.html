@@ -1,30 +1,58 @@
-<div class="row">
-  <div class="col-12 col-md-8">
-    <h2>Login</h2>
-    <form (ngSubmit)="onLoginSubmit()">
-      <div role="alert" *ngIf="formError" class="alert alert-danger">
+<div class="login-wrap container">
+  <h1 class="page-title">Login</h1>
+
+  <div class="login-card">
+    <form #f="ngForm" (ngSubmit)="onLoginSubmit()" novalidate>
+      <div role="alert" *ngIf="formError" class="alert alert-danger mb-3">
         {{ formError }}
       </div>
-      <div class="form-group">
-        <label for="name">Name</label>
-        <input type="text" name="name" placeholder="Enter Name"
-               [(ngModel)]="credentials.name">
+
+      <!-- Email -->
+      <div class="row align-items-center mb-3">
+        <label for="email" class="col-12 col-md-3 col-form-label text-md-end">Email:</label>
+        <div class="col-12 col-md-7">
+          <input id="email"
+                 name="email"
+                 type="email"
+                 class="form-control form-control-sm"
+                 placeholder="Enter email address"
+                 [(ngModel)]="credentials.email"
+                 #emailModel="ngModel"
+                 required
+                 [class.is-invalid]="submitted && emailModel.invalid">
+          <div class="invalid-feedback d-block" *ngIf="submitted && emailModel.invalid">
+            Email is required.
+          </div>
+        </div>
       </div>
-      <div class="form-group">
-        <label for="email">Email Address</label>
-        <input type="email" name="email"
-               placeholder="Enter email address"
-               [(ngModel)]="credentials.email">
+
+      <!-- Password -->
+      <div class="row align-items-center mb-4">
+        <label for="password" class="col-12 col-md-3 col-form-label text-md-end">Password:</label>
+        <div class="col-12 col-md-7">
+          <input id="password"
+                 name="password"
+                 type="password"
+                 class="form-control form-control-sm"
+                 placeholder="e.g. 12+ alphanumerics"
+                 [(ngModel)]="credentials.password"
+                 #passwordModel="ngModel"
+                 required
+                 [class.is-invalid]="submitted && passwordModel.invalid">
+          <div class="invalid-feedback d-block" *ngIf="submitted && passwordModel.invalid">
+            Password is required.
+          </div>
+        </div>
       </div>
-      <div class="form-group">
-        <label for="password">Password</label>
-        <input type="password" class="form-control" id="password"
-               name="password" placeholder="e.g 12+ alphanumerics"
-               [(ngModel)]="credentials.password">
+
+      <!-- Buttons -->
+      <div class="row">
+        <div class="col-12 col-md-7 offset-md-3 d-flex align-items-center">
+          <button type="submit" class="btn btn-primary btn-sm me-3" [disabled]="!f.valid || loading">{{ loading ? 'Logging in…' : 'Login' }}</button>
+          <button type="button" class="btn btn-primary btn-sm me-3" [routerLink]="['/register']">Sign Up</button>
+          <a routerLink="/forgot-password" class="small">Forgot password?</a>
+        </div>
       </div>
-      <button type="submit" role="button" class="btn btn-primary">
-        Sign In!
-      </button>
     </form>
   </div>
 </div>

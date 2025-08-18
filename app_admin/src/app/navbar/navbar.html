@@ -1,27 +1,58 @@
-<nav class="navbar navbar-expand navbar-light bg-light">
-  <a class="navbar-brand" href="#">
-    <img src="/assets/images/logo.png">
-  </a>
-  <button class="navbar-toggler" type="button" data-toggle="collapse"
-          data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup"
-          aria-expanded="false" aria-label="Toggle navigation">
-    <span class="navbar-toggler-icon"></span>
-  </button>
-  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-    <div class="navbar-nav">
-      <a class="nav-link active" routerLink="">
-        Trips<span class="
-sr-only ">(current)</span>
-      </a>
-    </div>
-  </div>
-  <div class="navbar-end ">
-    <a class="nav-item" routerLink="login" *ngIf="!isLoggedIn()">
-      <span class="has-icon-left">Log In</span>
+<nav class="navbar navbar-expand navbar-light bg-transparent">
+  <div class="container d-flex align-items-center">
+
+    <!-- brand -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
+      <img src="/assets/images/logo.png" alt="Travlr Getaways" style="height:70px;">
     </a>
-    <a class="nav-item active" (click)="onLogout()"
-       *ngIf="isLoggedIn()">
-      <span class="has-icon-left ">Log Out</span>
-    </a>
+
+    <!-- left group -->
+    <ul class="navbar-nav ms-3 me-auto align-items-center">
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/travel" routerLinkActive="active">Travel</a>
+      </li>
+      <li class="sep"></li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="http://localhost:3000/news.html" rel="noopener">News</a>
+      </li>
+      <li class="sep"></li>
+
+      <!-- logged-in only -->
+      <li class="nav-item" *ngIf="isLoggedIn()">
+        <a class="nav-link" routerLink="/reservations" routerLinkActive="active">Reservations</a>
+      </li>
+      <li class="sep" *ngIf="isLoggedIn()"></li>
+
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/admin" routerLinkActive="active">Admin</a>
+      </li>
+      <li class="sep"></li>
+    </ul>
+
+    <!-- right group -->
+    <ul class="navbar-nav ms-auto align-items-center">
+      <li class="nav-item me-3">
+        <a class="nav-link" routerLink="/checkout">
+          <span class="me-1" aria-hidden="true">🛒</span>
+          <span class="d-none d-sm-inline">Checkout</span>
+        </a>
+      </li>
+      <li class="sep"></li>
+
+      <li class="nav-item" *ngIf="!isLoggedIn()">
+        <a class="nav-link d-flex align-items-center" routerLink="/login">
+          <span aria-hidden="true" class="me-1">👤</span>
+          Login
+        </a>
+      </li>
+      <li class="nav-item" *ngIf="isLoggedIn()">
+        <a class="nav-link d-flex align-items-center" role="button" (click)="onLogout()">
+          <span aria-hidden="true" class="me-1">👤</span>
+          Logout
+        </a>
+      </li>
+    </ul>
+
   </div>
 </nav>

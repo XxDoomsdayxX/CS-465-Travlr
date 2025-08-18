@@ -1,0 +1,29 @@
+:host {
+  display: block;
+}
+
+.blank-wrap {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blank-card {
+  text-align: center;
+  padding: 24px 28px;
+  border: 1px dashed #bfbfbf;
+  background: rgba(255,255,255,0.9);
+  border-radius: 8px;
+}
+
+  .blank-card h1 {
+    margin: 0 0 8px 0;
+    font-weight: 700;
+  }
+
+.btn-back {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+}

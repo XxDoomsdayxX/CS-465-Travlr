@@ -3,6 +3,8 @@ import { BROWSER_STORAGE } from '../storage';
 import { User } from '../models/user';
 import { AuthResponse } from '../models/auth-response';
 import { TripData } from '../services/trip-data';
+import { Observable } from 'rxjs';
+import { tap } from 'rxjs/operators';
 
 @Injectable({
   providedIn: 'root'
@@ -71,43 +73,23 @@ export class AuthenticationService {
   // result and only process when the Observable condition is satisfied 
   // Uncomment the two console.log messages for additional debugging 
   // information. 
-  public login(user: User, passwd: string): void {
-    this.tripDataService.login(user, passwd)
-      .subscribe({
-        next: (value: any) => {
-          if (value) {
-            console.log(value);
-            this.authResp = value;
-            this.saveToken(this.authResp.token);
-          }
-        },
+  public login(user: User, passwd: string): Observable<AuthResponse> {
+    return this.tripDataService.login(user, passwd).pipe(
+      tap((value: any) => {
+        if (value?.token) {
+          this.authResp = value;
+          this.saveToken(this.authResp.token);
+        }
         error: (error: any) => {
           console.log('Error: ' + error);
         }
       })
+    );
   }
 
   // Register method that leverages the register method in
   // tripDataService
-  // Because that method returns an observable, we subscribe to the  
-  // result and only process when the Observable condition is satisfied 
-  // Uncomment the two console.log messages for additional debugging 
-  // information. Please Note: This method is nearly identical to the 
-  // login method because the behavior of the API logs a new user in 
-  // immediately upon registration 
-  public register(user: User, passwd: string): void {
-    this.tripDataService.register(user, passwd)
-      .subscribe({
-        next: (value: any) => {
-          if (value) {
-            console.log(value);
-            this.authResp = value;
-            this.saveToken(this.authResp.token);
-          }
-        },
-        error: (error: any) => {
-          console.log('Error: ' + error);
-        }
-      })
+  public register(user: User, passwd: string): Observable<any> {
+    return this.tripDataService.register(user, passwd);
   }
 }

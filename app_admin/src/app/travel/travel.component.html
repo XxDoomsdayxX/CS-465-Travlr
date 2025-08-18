@@ -1,0 +1,72 @@
+<h1 class="page-title">Travel</h1>
+
+<div class="list-title">
+  Editable List of Stuff
+  <a class="back-link" routerLink="/">‹ Back to Home </a>
+</div>
+
+<!-- Right-side search + Add a Trip -->
+<div class="toolbar">
+  <div class="spacer"></div>
+  <div class="right-controls">
+    <input class="search-input"
+           type="text"
+           [(ngModel)]="searchTerm"
+           (ngModelChange)="pageIndex = 0"
+           placeholder="search travel" />
+    <button *ngIf="showActions" class="btn-add" (click)="addTrip()">Add a Trip</button>
+  </div>
+</div>
+
+<!-- Tabs + Table box -->
+<div class="table-wrap">
+  <div class="tabs tabs-in-box">
+    <button class="tab" [class.active]="activeTab==='All'" (click)="setTab('All')">All ({{ countAll }})</button>
+    <button class="tab" [class.active]="activeTab==='Beaches'" (click)="setTab('Beaches')">Beaches ({{ countBeaches }})</button>
+    <button class="tab" [class.active]="activeTab==='Cruises'" (click)="setTab('Cruises')">Cruises ({{ countCruises }})</button>
+    <button class="tab" [class.active]="activeTab==='Mountains'" (click)="setTab('Mountains')">Mountains ({{ countMountains }})</button>
+  </div>
+
+  <div class="table-panel">
+    <table class="trip-table">
+      <thead>
+        <tr>
+          <th class="col-id">ID</th>
+          <th>Name</th>
+          <th>Length</th>
+          <th>Start</th>
+          <th>Resort</th>
+          <th class="col-money">Per Person</th>
+          <th *ngIf="showActions" class="col-actions"></th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let t of paged; let i = index; trackBy: trackByCode" [class.alt]="i % 2 === 1">
+          <td class="nowrap col-id">{{ t.code }}</td>
+          <td class="nowrap">{{ t.name }}</td>
+          <td class="nowrap">{{ t.length }}</td>
+          <td class="nowrap">{{ t.start | date:'MMM d, y' }}</td>
+          <td class="nowrap resort-col">{{ t.resort }}</td>
+          <td class="nowrap col-money">{{ t.perPerson | currency:'USD':'symbol' }}</td>
+
+          <td *ngIf="showActions" class="col-actions">
+            <a class="edit" (click)="editTrip(t)">Edit</a>
+            <button class="del" title="Delete" (click)="confirmDelete(t)">✕</button>
+          </td>
+        </tr>
+
+        <tr *ngIf="paged.length === 0">
+          <td class="empty" colspan="7">No trips match your filter.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Pager -->
+<div class="pager">
+  <button (click)="prev()" [disabled]="pageIndex===0">‹ previous</button>
+  <span>Page {{ pageIndex + 1 }} / {{ totalPages }}</span>
+  <button (click)="next()" [disabled]="pageIndex + 1 >= totalPages">next ›</button>
+</div>

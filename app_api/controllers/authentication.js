@@ -27,7 +27,7 @@ const register = async (req, res) => {
         const token = user.generateJWT();
         return res
             .status(201)
-            .json(token);
+            .json({token});
     }
 };
 

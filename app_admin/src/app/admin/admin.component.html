@@ -1,0 +1,71 @@
+<div class="admin-shell">
+  <!-- Top blue header bar -->
+  <header class="admin-topbar">
+    <div class="brand">
+      <span class="logo-box">My Project</span>
+    </div>
+    <div class="top-icons">
+      <button class="icon" aria-label="Help">?</button>
+      <button class="icon" aria-label="Messages">💬</button>
+      <button class="icon" aria-label="Mail">✉️</button>
+      <button class="icon" aria-label="Account">👤</button>
+    </div>
+  </header>
+
+  <div class="admin-body">
+    <!-- Left vertical nav -->
+    <aside class="admin-sidenav">
+      <a class="navlink active" routerLink="/travel">Travel</a>
+      <a class="navlink" routerLink="/reservations">Reservations</a>
+      <a class="navlink" routerLink="/users">Users</a>
+      <a class="navlink" routerLink="/settings">Settings</a>
+    </aside>
+
+    <!-- Main work area -->
+    <main class="admin-content">
+      <form class="panel" [formGroup]="form" (ngSubmit)="save()">
+        <fieldset>
+          <legend>{{ form.value.groupName || 'Group Name' }}</legend>
+
+          <div class="row">
+            <label for="code">ID:</label>
+            <input id="code" formControlName="code" />
+          </div>
+
+          <div class="row">
+            <label for="destination">Destination:</label>
+            <input id="destination" class="long" formControlName="destination" />
+          </div>
+
+          <div class="row stay">
+            <label>Length of Stay:</label>
+            <input type="number" class="num" formControlName="nights" min="0" />
+            <span class="unit">Nights</span>
+            <input type="number" class="num" formControlName="days" min="0" />
+            <span class="unit">Days</span>
+          </div>
+
+          <div class="row date">
+            <label for="start">Start Date:</label>
+            <input id="start" type="date" formControlName="start" />
+            <span class="calendar-icon" aria-hidden="true">📅</span>
+          </div>
+
+          <div class="row">
+            <label for="resort">Resort:</label>
+            <input id="resort" class="long" formControlName="resort" />
+          </div>
+
+          <div class="row">
+            <label for="perPerson">Per Person:</label>
+            <input id="perPerson" type="number" class="short" formControlName="perPerson" />
+          </div>
+
+          <div class="row actions">
+            <button type="submit" class="btn">Save</button>
+          </div>
+        </fieldset>
+      </form>
+    </main>
+  </div>
+</div>

@@ -41,6 +41,8 @@ export class EditTrip implements OnInit {
       _id: [],
       code: [tripCode, Validators.required],
       name: ['', Validators.required],
+      nights: [0, [Validators.required, Validators.min(0)]],
+      days: [0, [Validators.required, Validators.min(0)]],
       length: ['', Validators.required],
       start: ['', Validators.required],
       resort: ['', Validators.required],
@@ -49,43 +51,38 @@ export class EditTrip implements OnInit {
       description: ['', Validators.required]
     })
 
-    this.tripData.getTrip(tripCode)
-      .subscribe({
-        next: (value: any) => {
-          this.trip = value;
-          // Populate our record into the form 
-          this.editForm.patchValue(value[0]);
-          if (!value) {
-            this.message = 'No Trip Retrieved!';
-          }
-          else {
-            this.message = 'Trip: ' + tripCode + ' retrieved';
-          }
-          console.log(this.message);
-        },
-        error: (error: any) => {
-          console.log('Error: ' + error);
+    this.tripData.getTrip(tripCode).subscribe({
+      next: (value: any) => {
+        this.trip = value;
+        const trip = value[0];
+        this.editForm.patchValue(trip);
+
+        const m = (trip?.length || '').match(/(\d+)\s*nights?\s*\/\s*(\d+)\s*days?/i);
+        if (m) {
+          this.editForm.patchValue({ nights: +m[1], days: +m[2] });
         }
-      })
+      },
+      error: (error: any) => console.log('Error: ' + error)
+    });
   } 
 
   public onSubmit() {
-    this.submitted = true;
+    const n = Number(this.editForm.value.nights) || 0;
+    const d = Number(this.editForm.value.days) || 0;
+    this.editForm.patchValue({ length: `${n} nights / ${d} days` });
 
+    this.submitted = true;
     if (this.editForm.valid) {
-      this.tripData.updateTrip(this.editForm.value)
-        .subscribe({ 
-          next: (value: any) => {
-            console.log(value);
-            this.router.navigate(['']);
-          },
-          error: (error: any) => {
-            console.log('Error: ' + error);
-          }
-        })
+      this.tripData.updateTrip(this.editForm.value).subscribe({
+        next: () => this.router.navigate(['']),
+        error: (error: any) => console.log('Error: ' + error)
+      });
     }
   }
 
-  // get the form short name to access the form fields 
+  public showPicker(input: HTMLInputElement) {
+    const anyInput = input as any;
+    if (anyInput.showPicker) { anyInput.showPicker(); } else { input.focus(); }
+  }
   get f() { return this.editForm.controls; }
 }

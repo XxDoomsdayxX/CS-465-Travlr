@@ -1,0 +1,25 @@
+html, body {
+  height: 100%;
+}
+
+.navbar .sep {
+  width: 1px;
+  height: 24px;
+  background: rgba(0,0,0,.2);
+  margin: 0 12px;
+}
+
+.nav-link .me-1 {
+  line-height: 1;
+}
+
+.navbar {
+  font-family: Arial, Helvetica, sans-serif;
+}
+  .navbar .nav-link {
+    font-weight: 600;
+  }
+
+  .navbar .sep {
+    background: rgba(0,0,0,.35);
+  }

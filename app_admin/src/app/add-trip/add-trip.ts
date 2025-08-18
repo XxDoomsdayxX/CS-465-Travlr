@@ -26,6 +26,8 @@ export class AddTrip implements OnInit {
       _id: [],
       code: ['', Validators.required],
       name: ['', Validators.required],
+      nights: [3, [Validators.required, Validators.min(0)]],
+      days: [3, [Validators.required, Validators.min(0)]],
       length: ['', Validators.required],
       start: ['', Validators.required],
       resort: ['', Validators.required],
@@ -36,6 +38,11 @@ export class AddTrip implements OnInit {
   }
 
   public onSubmit() {
+    const n = Number(this.addForm.value.nights) || 0;
+    const d = Number(this.addForm.value.days) || 0;
+    this.addForm.patchValue({ length: `${n} nights / ${d} days` });
+
+
     this.submitted = true;
     if (this.addForm.valid) {
       this.tripService.addTrip(this.addForm.value)
@@ -50,6 +57,10 @@ export class AddTrip implements OnInit {
         });
     }
   }
-  // get the form short name to access the form fields 
+
+  public showPicker(input: HTMLInputElement) {
+    const anyInput = input as any;
+    if (anyInput.showPicker) { anyInput.showPicker(); } else { input.focus(); }
+  }
   get f() { return this.addForm.controls; }
 } 

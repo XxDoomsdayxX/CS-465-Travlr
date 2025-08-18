@@ -1,0 +1,97 @@
+.trip-fieldset {
+  border: 2px solid rgba(0,0,0,.55);
+  border-radius: 8px;
+  padding: 1rem 1.25rem 1.25rem;
+  background: transparent;
+}
+
+  .trip-fieldset legend {
+    font-weight: 700;
+    padding: 0 .5rem;
+  }
+
+/* Typography and spacing */
+.page-title {
+  font-weight: 700;
+  margin: .5rem 0 1rem;
+}
+
+.trip-form .col-form-label {
+  font-weight: 600;
+}
+/* requested weight */
+.invalid-feedback {
+  font-size: .85rem;
+}
+
+/* Layout tweaks to match wireframe proportions */
+.input-short {
+  max-width: 240px;
+}
+
+.container {
+  max-width: 900px;
+}
+
+
+.los {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 8px;
+  flex-wrap: wrap;
+}
+
+.num-input {
+  width: 80px;
+  text-align: center;
+  padding-left: .25rem;
+  padding-right: .25rem;
+}
+
+.los-label {
+  margin-right: 12px;
+}
+
+.startdate {
+  display: inline-flex;
+  align-items: center;
+}
+
+.date-input {
+  width: 160px;
+  margin-right: 8px;
+}
+
+.calendar-btn {
+  width: 40px;
+  height: 38px;
+  padding: 0;
+  line-height: 1;
+}
+
+/* keep previous transparent panel + bold labels */
+.trip-fieldset {
+  border: 2px solid rgba(0,0,0,.55);
+  border-radius: 8px;
+  padding: 1rem 1.25rem 1.25rem;
+  background: transparent;
+}
+
+  .trip-fieldset legend {
+    font-weight: 700;
+    padding: 0 .5rem;
+  }
+
+.trip-form .col-form-label {
+  font-weight: 600;
+}
+
+.page-title {
+  font-weight: 700;
+  margin: .5rem 0 1rem;
+}
+
+.invalid-feedback {
+  font-size: .85rem;
+}

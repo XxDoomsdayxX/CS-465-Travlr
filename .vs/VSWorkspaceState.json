@@ -4,12 +4,11 @@
     "\\app_admin",
     "\\app_admin\\src",
     "\\app_admin\\src\\app",
-    "\\app_admin\\src\\app\\utils",
-    "\\app_api\\config",
+    "\\app_admin\\src\\app\\navbar",
+    "\\app_admin\\src\\app\\trip-card",
     "\\app_api\\controllers",
-    "\\app_api\\models",
     "\\app_api\\routes"
   ],
-  "SelectedNode": "\\app_admin\\src\\app\\app.config.ts",
+  "SelectedNode": "\\app_admin\\src\\app\\trip-card\\trip-card.html",
   "PreviewInSolutionExplorer": false
 }

@@ -1,18 +1,27 @@
 <div class="card">
   <div class="card-header">{{ trip.name }}</div>
-  <img src="assets/images/{{ trip.image }}"
-       alt="trip thumbnail"
-       class="card-img-top" />
+  <img [src]="imageUrl(trip?.image)"
+     alt="trip thumbnail"
+     class="card-img-top"
+     (error)="onImgError($event)" />
   <div class="card-body">
     <h6 class="card-subtitle mb-2 text-muted">
       {{ trip.resort }}
     </h6>
     <p class="card-subtitle mt-3 mb-3 text-muted">
-      {{ trip.length }} only {{ trip.perPerson | currency: 'USD': 'symbol' }} per person
+      {{ trip.length }} only
+      <ng-container *ngIf="isNumber(trip.perPerson); else rawPrice">
+        {{ trip.perPerson | currency:'USD':'symbol' }}
+      </ng-container>
+      <ng-template #rawPrice>{{ trip.perPerson }}</ng-template>
+      per person
     </p>
     <p class="card-text" [innerHTML]="trip.description"></p>
-    <div *ngIf="isLoggedIn()">
+    <div *ngIf="isLoggedIn()" class="d-flex w-100 align-items-center">
       <button (click)="editTrip(trip)" class="btn btn-info">Edit Trip</button>
+      <button (click)="deleteTrip()" class="btn btn-outline-danger ms-auto ml-auto" [disabled]="deleting">
+        {{ deleting ? 'Deleting…' : 'Delete' }}
+      </button>
     </div>
   </div>
 </div>

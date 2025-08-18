@@ -1,23 +1,23 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from "@angular/forms";
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { AuthenticationService } from '../services/authentication.service';
 import { User } from '../models/user'; 
 
 @Component({
   selector: 'app-login',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, RouterLink],
   templateUrl: './login.component.html',
   styleUrl: './login.component.css'
 })
 export class LoginComponent {
   public formError: string = '';
   submitted = false;
+  loading = false;
 
   credentials = {
-    name: '',
     email: '',
     password: '' 
   }
@@ -31,37 +31,51 @@ export class LoginComponent {
   }
 
   public onLoginSubmit(): void {
+    this.submitted = true;
     this.formError = '';
-    if (!this.credentials.email || !this.credentials.password ||
-      !this.credentials.name) {
+    if (!this.credentials.email || !this.credentials.password) {
       this.formError = 'All fields are required, please try again';
-      this.router.navigateByUrl('#'); // Return to login page 
-    } else {
-      this.doLogin();
+      return;
     }
+
+    this.doLogin();
   }
 
   private doLogin(): void {
     let newUser = {
-      name: this.credentials.name,
+      name: '',
       email: this.credentials.email
     } as User;
+    this.loading = true;
 
-    console.log('LoginComponent::doLogin'); 
-    console.log(this.credentials); 
-    this.authenticationService.login(newUser,
-      this.credentials.password);
-
-    if (this.authenticationService.isLoggedIn()) {
-      // console.log('Router::Direct'); 
-      this.router.navigate(['']);
-    } else {
-      var timer = setTimeout(() => {
-        if (this.authenticationService.isLoggedIn()) {
-          // console.log('Router::Pause'); 
+   // console.log('LoginComponent::doLogin'); 
+   // console.log(this.credentials); 
+    this.authenticationService.login(newUser, this.credentials.password)
+      .subscribe({
+        next: () => {
+          this.loading = false;
           this.router.navigate(['']);
+        },
+        error: (err) => {
+          this.loading = false;
+
+          const status = err?.status;
+          const msg = (err?.error?.message || '').toLowerCase();
+
+          if (status === 401) {
+            if (msg.includes('not found') || msg.includes('no user')) {
+              this.formError = 'No account found for that email. Try Sign Up.';
+            } else {
+              this.formError = 'Email or password is incorrect.';
+            }
+          } else if (status === 400) {
+            this.formError = 'Email and password are required.';
+          } else if (status === 404) {
+            this.formError = 'Authentication service error. Please try again.';
+          } else {
+            this.formError = 'Unable to log in. Please try again.';
+          }
         }
-      }, 3000);
-    }
+      });
   }
 }

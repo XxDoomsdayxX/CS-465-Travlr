@@ -41,6 +41,11 @@ export class TripData {
     return this.http.post<Trip>(this.url, formData);
   }
 
+  deleteTrip(code: string): Observable<void> {
+    // console.log('Inside TripData::deleteTrip');
+    return this.http.delete<void>(`${this.url}/${code}`);
+  }
+
   // Call to our /login endpoint, returns JWT
   login(user: User, passwd: string): Observable<AuthResponse> {
     // console.log('Inside TripData::login');

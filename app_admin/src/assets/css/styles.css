@@ -1,1 +1,10 @@
 /* You can add global styles to this file, and also import other style files */
+html, body, app-root {
+  height: 100%;
+}
+
+body {
+  background: url('/assets/images/bg-pattern.jpg') repeat-x center top, #ffb744 url('/assets/images/bg-body.jpg') repeat left bottom;
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+}
